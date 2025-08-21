@@ -1,0 +1,7 @@
+course controller
+
+  @GetMapping("courses")
+    public List<Course> availabeCourses()
+    {
+      return courseController.availabeCourses();
+    }
